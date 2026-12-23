@@ -159,17 +159,17 @@ New independent Thai translation: **[CXZP](https://github.com/CXZP)** ([#28](htt
 German translation: **[Y4mikuro](https://github.com/Y4mikuro)** and their assisting friend ([#4](https://github.com/Lani27/azur-promilia-english-patch/issues/4)).
 Korean translation: **[jinhhyoun-ctrl](https://github.com/jinhhyoun-ctrl)** ([#20](https://github.com/Lani27/azur-promilia-english-patch/issues/20)).
 
-The table shows exact matches against the **72,244 English entries** in `news-20261211`.
+The table shows exact matches against the **76,094 English entries** in `data-jp-3510739-20261217`. The Thai and French packs include the translations submitted in [#43](https://github.com/Lani27/azur-promilia-english-patch/issues/43) and [#46](https://github.com/Lani27/azur-promilia-english-patch/issues/46).
 
 | Language | Translated | English fallback |
 | --- | ---: | ---: |
-| Français | 65,951 | 6,293 |
-| Bahasa Indonesia | 63,594 | 8,650 |
-| Deutsch | 60,877 | 11,367 |
-| ไทย | 65,850 | 6,394 |
-| 한국어 | 60,944 | 11,300 |
-| Español | 63,138 | 9,106 |
-| Português (Brasil) | 61,544 | 10,700 |
+| Français | 68,980 | 7,114 |
+| Bahasa Indonesia | 62,722 | 13,372 |
+| Deutsch | 60,084 | 16,010 |
+| ไทย | 71,309 | 4,785 |
+| 한국어 | 60,142 | 15,952 |
+| Español | 62,286 | 13,808 |
+| Português (Brasil) | 60,735 | 15,359 |
 
 The patcher uses English for missing entries and changed references. The contributor review files preserve previous wording. The editable kits also flag formatting problems for review.
 
