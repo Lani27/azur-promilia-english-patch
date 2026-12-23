@@ -143,7 +143,7 @@ Version 0.6.17 corrects the message shown when content versions match without a 
 
 **Broken installation after an update or repair?** Update to the latest patcher, close the game and official launcher, then press **Apply English / Apply translation**. The patcher automatically repairs supported missing or damaged files, rebuilds verified Japanese backups when available and resumes recognized interrupted patches before continuing. Keep the patcher's recovery files; do not delete AppData. If something cannot be repaired safely, the patcher explains the problem and next step.
 
-The [current English data](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/data-jp-3510739-20261217) includes **76,094 entries** for Japanese build **3510739**, **97 graphics** and **39 news articles**. The [English base kit](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/translator-kit.zip) still contains the earlier English wording.
+The [current English data](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/data-jp-3510739-20261217) includes **76,094 entries** for Japanese build **3510739**, **97 graphics** and **39 news articles**. The [English base kit](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translator-kit.zip) uses this same catalog.
 
 The [December 4 English release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/data-spacing-duel-glossary-20261204) contains **72,213 supported game/interface translations**, **89 approved English graphics** and **32 news article bodies** for content **3330236**. It preserves earlier content, including Kibo gene corrections, and adds 289 reviewed text corrections, 117 glossary additions/corrections, and dialogue/Kibo layout improvements. Farm labels and equipment descriptions retain their full English wording. Later updates arrive through the patcher. Automated temporary-copy checks matched all 72,213 strings with no missing translations in that supported set. New or changed game text can remain Japanese until matching English is available. Unsupported image lettering and untested layouts are not covered by that count.
 
@@ -185,9 +185,9 @@ These are Windows updates. Existing [Android data releases](https://github.com/L
 
 ## Contribute translations
 
-[Download the translation kits](CONTRIBUTING.md) for `translator-files-20261212.1`. The seven prefilled kits and the blank kit each contain **72,244 entries**. Edit only the target text. Keep Japanese, English, context and entry IDs unchanged.
+[Download the translation kits](CONTRIBUTING.md) for `translator-files-20261223.1`. The seven prefilled kits and the blank kit each contain **76,094 entries**. Edit only the target text. Keep Japanese, English, context and entry IDs unchanged.
 
-The [20261202.5 contributor release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/translator-files-20261202.5) includes review reports that preserve previous and conflicting wording. Missing files in an older kit do not need to be recreated manually; use the current complete kit.
+Each prefilled ZIP in the [20261223.1 release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/translator-files-20261223.1) includes `REVIEW.html` and `review.json`. Use them to find new entries, changed references and earlier translations that need review.
 
 Submit a complete or partial ZIP through **[Translation submission](https://github.com/Lani27/azur-promilia-english-patch/issues/new?template=translation.yml)**, including the language and kit version. Submissions are reviewed before publication.
 
