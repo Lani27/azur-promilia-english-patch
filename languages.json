@@ -99,13 +99,13 @@
         "community-thai-sdf-v1",
         "hosted-language-updates-v1"
       ],
-      "revision": 2,
-      "sha256": "4cb98e6af2d87d465231d6b88c0e44ec051f1b21d117147d669b56aa990b11c4",
-      "size": 11413903,
-      "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/language-th-20261212.1/th.language-pack.json.gz",
-      "version": "20261212.1"
+      "revision": 3,
+      "sha256": "6f3c82080856f33e361a482860a7a961f643e3156ad2caac78167b4c9efa212f",
+      "size": 12601536,
+      "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/language-th-20261223.1/th.language-pack.json.gz",
+      "version": "20261223.1"
     }
   },
   "schema": 1,
-  "sequence": 1797077137950
+  "sequence": 1798036402575
 }
