@@ -17,23 +17,23 @@ Korean translation: **[jinhhyoun-ctrl](https://github.com/jinhhyoun-ctrl)** ([#2
 
 ## Download an editable kit
 
-Current kit release: **[translator-files-20261212.1](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/translator-files-20261212.1)**.
-The eight kits use the English catalog from `news-20261211`. Each contains **72,244 entries**. Choose one of seven prefilled languages or start with the blank kit.
+Current kit release: **[translator-files-20261223.1](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/translator-files-20261223.1)**.
+The eight kits use the English catalog from `data-jp-3510739-20261217`. Each contains **76,094 entries**. Choose one of seven prefilled languages or start with the blank kit.
 
 | Language | ZIP with instructions | Editable JSON | Kit coverage |
 | --- | --- | --- | --- |
-| Start a new language | [Blank kit](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/translator-kit.zip) | [translations.json](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/translations.json) | All 72,244 targets blank |
-| Français | [ZIP](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/translations.fr.zip) | [Editable JSON](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/translations.fr.json) | 65,951 filled, 6,293 to translate/review |
-| Bahasa Indonesia | [ZIP](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/translations.id.zip) | [Editable JSON](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/translations.id.json) | 63,594 filled, 8,650 to translate/review |
-| Deutsch | [ZIP](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/translations.de.zip) | [Editable JSON](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/translations.de.json) | 60,592 filled, 11,652 to translate/review |
-| ไทย | [ZIP](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/translations.th.zip) | [Editable JSON](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/translations.th.json) | 65,850 filled, 6,394 to translate/review |
-| 한국어 | [ZIP](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/translations.ko.zip) | [Editable JSON](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/translations.ko.json) | 60,943 filled, 11,301 to translate/review |
-| Español | [ZIP](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/translations.es.zip) | [Editable JSON](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/translations.es.json) | 62,518 filled, 9,726 to translate/review |
-| Português (Brasil) | [ZIP](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/translations.pt-BR.zip) | [Editable JSON](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/translations.pt-BR.json) | 60,550 filled, 11,694 to translate/review |
+| Start a new language | [Blank kit](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translator-kit.zip) | [translations.json](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translations.json) | All 76,094 targets blank |
+| Français | [ZIP](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translations.fr.zip) | [Editable JSON](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translations.fr.json) | 68,980 filled, 7,114 to translate/review |
+| Bahasa Indonesia | [ZIP](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translations.id.zip) | [Editable JSON](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translations.id.json) | 62,722 filled, 13,372 to translate/review |
+| Deutsch | [ZIP](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translations.de.zip) | [Editable JSON](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translations.de.json) | 59,803 filled, 16,291 to translate/review |
+| ไทย | [ZIP](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translations.th.zip) | [Editable JSON](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translations.th.json) | 71,309 filled, 4,785 to translate/review |
+| 한국어 | [ZIP](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translations.ko.zip) | [Editable JSON](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translations.ko.json) | 60,141 filled, 15,953 to translate/review |
+| Español | [ZIP](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translations.es.zip) | [Editable JSON](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translations.es.json) | 61,672 filled, 14,422 to translate/review |
+| Português (Brasil) | [ZIP](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translations.pt-BR.zip) | [Editable JSON](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translations.pt-BR.json) | 59,768 filled, 16,326 to translate/review |
 
 Choose a prefilled kit when your language already exists. These large JSON files
 are hosted as release downloads. You can download them without a GitHub account;
-sign in to GitHub to submit an issue. The ZIP includes the full [translator instructions](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261212.1/TRANSLATING.md).
+sign in to GitHub to submit an issue. The ZIP includes the full [translator instructions](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/TRANSLATING.md).
 
 ## Translate or correct text
 
@@ -64,7 +64,7 @@ downloads and update checks.
 
 ## When English changes
 
-The maintainer refreshes kits against the latest English and publishes a new version. Existing translations carry over where Japanese and English references still match. Every prefilled language ZIP includes `REVIEW.html` and `review.json`; these preserve earlier wording and unresolved conflicts. Pending entries use English in the game until reviewed and published. Coverage above reflects this exact kit version.
+The coverage table counts editable targets in this kit. A translation carries over when the Japanese and English references match and the target passes formatting checks. The patcher may still display an older translation that needs a formatting fix. Each prefilled ZIP includes `REVIEW.html` and `review.json` with previous wording and details of any conflicts.
 
 Open `REVIEW.html` first; it shows the first 1,000 review entries, and `review.json`
 contains the full list. Correct the target in the editable JSON, preserving
