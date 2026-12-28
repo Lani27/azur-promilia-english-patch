@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "sequence": 1798477716012,
+  "sequence": 1798477716013,
   "state": "ready",
   "minimum_patcher": "0.6.40",
-  "latest_patcher": "0.6.40",
+  "latest_patcher": "0.6.41",
   "minimum_engine": 1,
   "required_capabilities": [
     "camera-distance-fade-v1",
@@ -36,7 +36,7 @@
     "unity-ui-layout-v1",
     "unity-ui-text-flow-v1"
   ],
-  "patcher_url": "https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.40",
+  "patcher_url": "https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.41",
   "reason": "Patcher 0.6.40 is required to validate number formats in the English data.",
   "data": {
     "version": "jp-36345835-20261229",
@@ -59,9 +59,9 @@
     }
   },
   "patcher_asset": {
-    "version": "0.6.40",
-    "size": 104181248,
-    "sha256": "c340a78a110dc453ae868715289c9a4c12d2f6a05004074a85523123f0013f73"
+    "version": "0.6.41",
+    "size": 104323072,
+    "sha256": "218ac28aef6125063cb0bcf184cf6aef4cb81d7de131d541c960c830702a3136"
   },
   "game_content": {
     "schema": 1,
