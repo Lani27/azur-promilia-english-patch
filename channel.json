@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 1798560817596,
+  "sequence": 1798572241677,
   "state": "ready",
   "minimum_patcher": "0.6.40",
   "latest_patcher": "0.6.44",
@@ -39,23 +39,23 @@
   "patcher_url": "https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.44",
   "reason": "Patcher 0.6.40 is required to validate number formats in the English data.",
   "data": {
-    "version": "jp-36345835-20261229",
-    "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/data-jp-36345835-20261229/english-data.zip",
-    "size": 13308754,
-    "sha256": "d85ba886983810a49fd7601e079830a0e335075649ad0279178e25ea139eba62",
+    "version": "jp-36345835-20261230-moon",
+    "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/data-jp-36345835-20261230-moon/english-data.zip",
+    "size": 13308787,
+    "sha256": "de1855add1809a32d5361d08ef21f359dcd894b5311fb9d08c377dbfbcfe3a0d",
     "files": {
       "english.catalog.json.gz": {
-        "size": 13156788,
-        "sha256": "ec3c9c66e68e57cbbe1be1d5dbe83c79f0a6d874ce771732426cc3e5c5f92848"
+        "size": 13156666,
+        "sha256": "4a849a5b381e4d1e87f34a25530be09ec8830bff5f60128fb6ad1b55e5668292"
       },
       "mapping.json": {
-        "size": 835931,
-        "sha256": "91c7e9c204834d8dcfd53262e4b6f672973eb952756ddeb789215d47c8ac6378"
+        "size": 835938,
+        "sha256": "c1b5cbd5b6ed47d52de0aa8c1085eb66fe297cd37f6ddfee3f84493f9f7fb243"
       }
     },
     "news": {
       "size": 159755,
-      "sha256": "b3d6b0579af9972b02805900af4a286bb08d37262e10d5ec8e6c7041fe103817"
+      "sha256": "9ea7b62fc4cbc3660394c89675bd2ab416adad8d34356a0d551771c07d0a076c"
     }
   },
   "patcher_asset": {
