@@ -1,10 +1,24 @@
-# Azur Promilia English — v0.6.41
+# Azur Promilia English — v0.6.42
 
 CPDD community English patcher for the **Japanese PC client**. Community testers have successfully applied English and launched the game. Corrections and coverage updates will continue as the game updates.
 
 ## Download
 
-Download **[AzurPromiliaEnglish.exe](https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.41/AzurPromiliaEnglish.exe)** from the [v0.6.41 release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.41).
+Download **[AzurPromiliaEnglish.exe](https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.42/AzurPromiliaEnglish.exe)** from the [v0.6.42 release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.42).
+
+## Buff Tooltips (0.6.42)
+
+Hold **Left Alt** and hover over a buff or debuff on your HP bar or a boss bar to see what it does. The card shows the effect name, description, stacks, time left and available stat changes.
+
+- Press **F8** to open **Active**, press it again for **Passives**, and once more to close. Boss effects appear only on hover.
+- Hold **Left Alt** to drag the selected tab, resize the window with **− / +**, or hover over a row for details. The game remembers your scale.
+- Press **Shift+F8** to pin or hide the first detected passive beside your buff bar.
+
+Stacked values include the current stacks. The Passives tab tracks your character and Kibo. **Running** means a skill may still be waiting for its trigger. Some effects only provide a description, and a few values still need confirmation in combat.
+
+To enable the mod, close the game and launcher, then choose **Mods → Buff Tooltips → Install selected**. The mod starts off. If you used a test build, the same steps update it in place.
+
+This update is optional for patcher 0.6.40 and 0.6.41 users. English data is unchanged.
 
 ## Element Orb Icons and manual English downloads (0.6.41)
 
@@ -454,6 +468,7 @@ The **motion-sickness mods** group contains four independent options:
 
 The other mods remain separate:
 
+- **[Buff Tooltips](#buff-tooltips-0642)** shows player and boss effects on hover. Press **F8** to cycle through your active effects, character and Kibo passives, then close the window.
 - **English Graphic Replacement:** 89 English UI graphics, including the five achievement-book titles and five additional larger replacements. Uninstall restores the original graphics.
 - **Disable TAA:** changes the last-used anti-aliasing profile, leaving DLSS/FSR/XeSS and FPS settings alone. Removing it restores the saved setting; if that was also disabled, it enables TAA. **Will break shadows in cutscenes and menus.**
 - **Disable Camera Smoothing:** removes acceleration/deceleration from reviewed overworld and photo cameras. Sensitivity and pitch stay unchanged; controllers are affected too. It is optional and can be uninstalled independently.
