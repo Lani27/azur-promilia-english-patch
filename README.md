@@ -1,12 +1,20 @@
-# Azur Promilia English — v0.6.42
+# Azur Promilia English — v0.6.43
 
 CPDD community English patcher for the **Japanese PC client**. Community testers have successfully applied English and launched the game. Corrections and coverage updates will continue as the game updates.
 
 ## Download
 
-Download **[AzurPromiliaEnglish.exe](https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.42/AzurPromiliaEnglish.exe)** from the [v0.6.42 release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.42).
+Download **[AzurPromiliaEnglish.exe](https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.43/AzurPromiliaEnglish.exe)** from the [v0.6.43 release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.43).
 
-## Buff Tooltips (0.6.42)
+## Buff Tooltips (0.6.43)
+
+- Fixed a bug that could empty the **Passives** tab when a buff icon disappeared from the HUD.
+- Both **F8** tabs now check the whole local party, including off-field characters and Kibo. Team effects such as **Ghost Fire** should stay visible across character swaps while the game reports them as active.
+- Matching copies of a buff share a row. Different stack counts and timers stay separate. Boss effects still appear only on hover.
+
+**To update the mod**, close the game and launcher, update the patcher, then choose **Mods → Buff Tooltips → Install selected**. This also works if you already have the mod installed.
+
+Buff Tooltips is optional and starts off. English data is unchanged.
 
 Hold **Left Alt** and hover over a buff or debuff on your HP bar or a boss bar to see what it does. The card shows the effect name, description, stacks, time left and available stat changes.
 
@@ -14,11 +22,7 @@ Hold **Left Alt** and hover over a buff or debuff on your HP bar or a boss bar t
 - Hold **Left Alt** to drag the selected tab, resize the window with **− / +**, or hover over a row for details. The game remembers your scale.
 - Press **Shift+F8** to pin or hide the first detected passive beside your buff bar.
 
-Stacked values include the current stacks. The Passives tab tracks your character and Kibo. **Running** means a skill may still be waiting for its trigger. Some effects only provide a description, and a few values still need confirmation in combat.
-
-To enable the mod, close the game and launcher, then choose **Mods → Buff Tooltips → Install selected**. The mod starts off. If you used a test build, the same steps update it in place.
-
-This update is optional for patcher 0.6.40 and 0.6.41 users. English data is unchanged.
+Stacked values include the current stacks. **Running** means a skill may still be waiting for its trigger. Some effects only provide a description, and a few values still need confirmation in combat.
 
 ## Element Orb Icons and manual English downloads (0.6.41)
 
@@ -468,7 +472,7 @@ The **motion-sickness mods** group contains four independent options:
 
 The other mods remain separate:
 
-- **[Buff Tooltips](#buff-tooltips-0642)** shows player and boss effects on hover. Press **F8** to cycle through your active effects, character and Kibo passives, then close the window.
+- **[Buff Tooltips](#buff-tooltips-0643)** shows player and boss effects on hover. Press **F8** to cycle through your party’s active effects and passives, then close the window.
 - **English Graphic Replacement:** 89 English UI graphics, including the five achievement-book titles and five additional larger replacements. Uninstall restores the original graphics.
 - **Disable TAA:** changes the last-used anti-aliasing profile, leaving DLSS/FSR/XeSS and FPS settings alone. Removing it restores the saved setting; if that was also disabled, it enables TAA. **Will break shadows in cutscenes and menus.**
 - **Disable Camera Smoothing:** removes acceleration/deceleration from reviewed overworld and photo cameras. Sensitivity and pitch stay unchanged; controllers are affected too. It is optional and can be uninstalled independently.
