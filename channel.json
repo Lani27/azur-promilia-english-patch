@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "sequence": 1798572241677,
+  "sequence": 1798643266106,
   "state": "ready",
   "minimum_patcher": "0.6.40",
-  "latest_patcher": "0.6.44",
+  "latest_patcher": "0.6.45",
   "minimum_engine": 1,
   "required_capabilities": [
     "camera-distance-fade-v1",
@@ -36,32 +36,27 @@
     "unity-ui-layout-v1",
     "unity-ui-text-flow-v1"
   ],
-  "patcher_url": "https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.44",
-  "reason": "Patcher 0.6.40 is required to validate number formats in the English data.",
+  "patcher_url": "https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.45",
+  "reason": "Official English Kibo names and feedback fixes. Update to 0.6.45 and reapply English for the ON/OFF switches and two-line Mutation complete label.",
   "data": {
-    "version": "jp-36345835-20261230-moon",
-    "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/data-jp-36345835-20261230-moon/english-data.zip",
-    "size": 13308787,
-    "sha256": "de1855add1809a32d5361d08ef21f359dcd894b5311fb9d08c377dbfbcfe3a0d",
+    "version": "jp-36345835-20261230-kibo",
+    "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/data-jp-36345835-20261230-kibo/english-data.zip",
+    "size": 13328130,
+    "sha256": "156d508618b60b742d1bd9387164e712a480067d09f47215802d67f31fbc6eb0",
     "files": {
       "english.catalog.json.gz": {
-        "size": 13156666,
-        "sha256": "4a849a5b381e4d1e87f34a25530be09ec8830bff5f60128fb6ad1b55e5668292"
+        "size": 13157585,
+        "sha256": "7adb70a4dc2c2b9f8dfb4424b5c9cb59a73aaffc0fa87d3d7f6a6090d5351b7f"
       },
       "mapping.json": {
-        "size": 835938,
-        "sha256": "c1b5cbd5b6ed47d52de0aa8c1085eb66fe297cd37f6ddfee3f84493f9f7fb243"
+        "size": 1027264,
+        "sha256": "104347fb0bc2ffc09d180404f052aa8da8596b6894339cf4ab06948c155fa12f"
       }
     },
     "news": {
-      "size": 159755,
-      "sha256": "9ea7b62fc4cbc3660394c89675bd2ab416adad8d34356a0d551771c07d0a076c"
+      "size": 159782,
+      "sha256": "1252bc534584a78b9aa3548f0627a258562b461748d90f23613e2de7555d28b1"
     }
-  },
-  "patcher_asset": {
-    "version": "0.6.44",
-    "sha256": "a51c6499781c35f45420eff0cd5ed37aaab05a6c70fdcadaaade520a8d99f588",
-    "size": 106343424
   },
   "game_content": {
     "schema": 1,
@@ -74,5 +69,10 @@
       "static_package": 3075915
     },
     "verified_at": "2026-12-28T17:08:35+00:00"
+  },
+  "patcher_asset": {
+    "version": "0.6.45",
+    "size": 106404352,
+    "sha256": "867c7c14c1723958d83a13a16ee9e0fdaf3d1b74bfdbf0cb4c29cb6addec34bd"
   }
 }
