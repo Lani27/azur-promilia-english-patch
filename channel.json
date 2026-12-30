@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "sequence": 1798643266107,
+  "sequence": 1798643266108,
   "state": "ready",
   "minimum_patcher": "0.6.40",
-  "latest_patcher": "0.6.46",
+  "latest_patcher": "0.6.47",
   "minimum_engine": 1,
   "required_capabilities": [
     "camera-distance-fade-v1",
@@ -36,8 +36,8 @@
     "unity-ui-layout-v1",
     "unity-ui-text-flow-v1"
   ],
-  "patcher_url": "https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.46",
-  "reason": "Optional update. Choose Nihongo Kibo Names in Mods to match the Japanese localization and voice acting. Official English names remain the default.",
+  "patcher_url": "https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.47",
+  "reason": "Optional update. Download Korean or Chinese voices from the TW CDN in Mods. Keep or remove cached voice files in Settings.",
   "data": {
     "version": "jp-36345835-20261230-kibo",
     "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/data-jp-36345835-20261230-kibo/english-data.zip",
@@ -71,8 +71,8 @@
     "verified_at": "2026-12-28T17:08:35+00:00"
   },
   "patcher_asset": {
-    "version": "0.6.46",
-    "size": 106430464,
-    "sha256": "deb0eaa8c3c7bfdaed436970c8f433843c4707698b3941250916350dd5fe86d9"
+    "version": "0.6.47",
+    "size": 107876864,
+    "sha256": "58f237bc5fc1ecc32f24b6260e417af7cb231a1b74724598706e458a0a26c946"
   }
 }

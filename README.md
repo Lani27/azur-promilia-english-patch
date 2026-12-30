@@ -1,10 +1,24 @@
-# Azur Promilia English — v0.6.46
+# Azur Promilia English — v0.6.47
 
 CPDD community English patcher for the **Japanese PC client**. Community testers have successfully applied English and launched the game. Corrections and coverage updates will continue as the game updates.
 
 ## Download
 
-Download **[AzurPromiliaEnglish.exe](https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.46/AzurPromiliaEnglish.exe)** from the [v0.6.46 release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.46).
+Download **[AzurPromiliaEnglish.exe](https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.47/AzurPromiliaEnglish.exe)** from the [v0.6.47 release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.47).
+
+## Korean and Chinese voices (0.6.47)
+
+Close the game and the official launcher. In **Mods → Voice Language**, choose **Korean** or **Chinese**. The download starts immediately. Wait for verification before launching the game.
+
+- Each dub downloads directly from the TW CDN, about 1.65 GB per language. No audio is bundled with the patcher.
+- The patcher verifies the download and rebuilds all 169 JP voice archives. Allow about 1.71 GB extra for the Japanese recovery copies.
+- After switching languages, choose **Keep files** for faster switching or **Delete files** to free space. You can also remove either download under **Settings → Clean up…**. Installed voices and Japanese recovery files stay in place.
+- Updates handled by the patcher restore Japanese first and reapply your selected dub after the English patch. If the JP voice archives change, Japanese stays active and your selection is saved until a compatible layout is available.
+- Choose **Japanese** to restore the original voices offline. Do this before using an older patcher or updating independently through the official launcher.
+
+Voice language is independent of English text, Kibo names and other mods. This release leaves the translation data unchanged.
+
+Please report missing or incorrect lines with the voice language, character and quest or scene name.
 
 ## Nihongo Kibo Names (0.6.46)
 
