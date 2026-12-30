@@ -1,10 +1,16 @@
-# Azur Promilia English — v0.6.45
+# Azur Promilia English — v0.6.46
 
 CPDD community English patcher for the **Japanese PC client**. Community testers have successfully applied English and launched the game. Corrections and coverage updates will continue as the game updates.
 
 ## Download
 
-Download **[AzurPromiliaEnglish.exe](https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.45/AzurPromiliaEnglish.exe)** from the [v0.6.45 release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.45).
+Download **[AzurPromiliaEnglish.exe](https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.46/AzurPromiliaEnglish.exe)** from the [v0.6.46 release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.46).
+
+## Nihongo Kibo Names (0.6.46)
+
+This optional mod changes 38 Kibo names to match the original Japanese localization and voice acting. The text stays in English. Examples include Vespervamp → Nightfall, Staray → Meteor, Cloudy → Kurodime and Downybrinny → Mofurine. Official English names remain the default.
+
+Close the game and launcher. Choose **Apply English** if needed, then open **Mods**, tick **Nihongo Kibo Names** and choose **Install selected**. To restore official English names, select the same mod and choose **Uninstall selected**. Remove the mod before switching back to an older patcher.
 
 ## Kibo names and interface fixes (0.6.45)
 
