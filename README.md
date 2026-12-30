@@ -1,10 +1,18 @@
-# Azur Promilia English — v0.6.44
+# Azur Promilia English — v0.6.45
 
 CPDD community English patcher for the **Japanese PC client**. Community testers have successfully applied English and launched the game. Corrections and coverage updates will continue as the game updates.
 
 ## Download
 
-Download **[AzurPromiliaEnglish.exe](https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.44/AzurPromiliaEnglish.exe)** from the [v0.6.44 release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.44).
+Download **[AzurPromiliaEnglish.exe](https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.45/AzurPromiliaEnglish.exe)** from the [v0.6.45 release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.45).
+
+## Kibo names and interface fixes (0.6.45)
+
+Close the game and launcher, update the patcher, then click **Apply English**. The new English data supports 0.6.40 and newer. Update to 0.6.45 for both PC interface fixes.
+
+- The English glossary now includes 39 confirmed Kibo names. Names such as Boltantis, Nebula Eon, Birdling and Luporime carry through to eggs, skills, quests and announcements.
+- Switches show **OFF / ON** and Close buttons retain **Close**. The **Mutation complete** caption has more room for two lines.
+- The data update also fixes dialogue, quest titles and text layout on the farm, outfit, Abyss and reward screens.
 
 ## Buff Tooltips (0.6.44)
 
