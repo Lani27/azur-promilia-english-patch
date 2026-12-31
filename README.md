@@ -1,10 +1,20 @@
-# Azur Promilia English — v0.6.47
+# Azur Promilia English — v0.6.48
 
 CPDD community English patcher for the **Japanese PC client**. Community testers have successfully applied English and launched the game. Corrections and coverage updates will continue as the game updates.
 
 ## Download
 
-Download **[AzurPromiliaEnglish.exe](https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.47/AzurPromiliaEnglish.exe)** from the [v0.6.47 release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.47).
+Download **[AzurPromiliaEnglish.exe](https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.48/AzurPromiliaEnglish.exe)** from the [v0.6.48 release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.48).
+
+## Equip buttons and Kibo text fixes (0.6.48)
+
+Close the game and launcher, update the Windows patcher to **0.6.48**, then select **Apply English**.
+
+- The Anima and gear actions beside **Enhance** now use **Equip**. Menu headings keep **Equipment**.
+- All 23 **Freeze** definitions use “Prevents the target from acting.” Skill damage and durations are unchanged.
+- **Great Wolf Ul** is now **Great Wolf Uru** in the glossary and all 23 matching game strings, including bond objectives and skill text.
+
+The button fix requires 0.6.48. The [English data update](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/data-jp-36345835-20261231-equip) also works with patcher 0.6.40 and newer.
 
 ## Korean and Chinese voices (0.6.47)
 
