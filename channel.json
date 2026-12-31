@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 1798724194755,
+  "sequence": 1798726925373,
   "state": "ready",
   "minimum_patcher": "0.6.40",
   "latest_patcher": "0.6.48",
@@ -37,16 +37,16 @@
     "unity-ui-text-flow-v1"
   ],
   "patcher_url": "https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.48",
-  "reason": "Update to 0.6.48 and reapply English for the Anima and gear Equip buttons. English data also updates Great Wolf Uru and Freeze descriptions.",
+  "reason": "Apply English again for clearer skill descriptions, tutorials and UI messages. Use patcher 0.6.48 for the Equip button fixes.",
   "data": {
-    "version": "jp-36345835-20261231-equip",
-    "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/data-jp-36345835-20261231-equip/english-data.zip",
-    "size": 13327843,
-    "sha256": "f0e2010d217e7e5d148b18775bd8bed567afc20af7e97df8df60717e0762a44a",
+    "version": "jp-36345835-20261231-natural",
+    "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/data-jp-36345835-20261231-natural/english-data.zip",
+    "size": 13325384,
+    "sha256": "f1e2aa1e1f7c4d80f461204f64811f51fe3d4af840fe16c8fced0c1d8804f538",
     "files": {
       "english.catalog.json.gz": {
-        "size": 13157361,
-        "sha256": "b15b292a977d4d8e0c968ac94f1c4ee703521afbb303074f5d4684813a262119"
+        "size": 13154936,
+        "sha256": "5f8fe16bd1c23c567e0b034d1d460b4c7bc2c5ad72f69291a65f6d7dd842799b"
       },
       "mapping.json": {
         "size": 1027264,
@@ -57,6 +57,11 @@
       "size": 159782,
       "sha256": "1252bc534584a78b9aa3548f0627a258562b461748d90f23613e2de7555d28b1"
     }
+  },
+  "patcher_asset": {
+    "version": "0.6.48",
+    "size": 107876352,
+    "sha256": "80694a74a8fe100e699dce1d1dfd9cdd4fd2369561d4159bf0e953bf46451469"
   },
   "game_content": {
     "schema": 1,
@@ -69,10 +74,5 @@
       "static_package": 3075915
     },
     "verified_at": "2026-12-28T17:08:35+00:00"
-  },
-  "patcher_asset": {
-    "version": "0.6.48",
-    "size": 107876352,
-    "sha256": "80694a74a8fe100e699dce1d1dfd9cdd4fd2369561d4159bf0e953bf46451469"
   }
 }
