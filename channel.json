@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "sequence": 1798643266108,
+  "sequence": 1798724194755,
   "state": "ready",
   "minimum_patcher": "0.6.40",
-  "latest_patcher": "0.6.47",
+  "latest_patcher": "0.6.48",
   "minimum_engine": 1,
   "required_capabilities": [
     "camera-distance-fade-v1",
@@ -36,17 +36,17 @@
     "unity-ui-layout-v1",
     "unity-ui-text-flow-v1"
   ],
-  "patcher_url": "https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.47",
-  "reason": "Optional update. Download Korean or Chinese voices from the TW CDN in Mods. Keep or remove cached voice files in Settings.",
+  "patcher_url": "https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.48",
+  "reason": "Update to 0.6.48 and reapply English for the Anima and gear Equip buttons. English data also updates Great Wolf Uru and Freeze descriptions.",
   "data": {
-    "version": "jp-36345835-20261230-kibo",
-    "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/data-jp-36345835-20261230-kibo/english-data.zip",
-    "size": 13328130,
-    "sha256": "156d508618b60b742d1bd9387164e712a480067d09f47215802d67f31fbc6eb0",
+    "version": "jp-36345835-20261231-equip",
+    "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/data-jp-36345835-20261231-equip/english-data.zip",
+    "size": 13327843,
+    "sha256": "f0e2010d217e7e5d148b18775bd8bed567afc20af7e97df8df60717e0762a44a",
     "files": {
       "english.catalog.json.gz": {
-        "size": 13157585,
-        "sha256": "7adb70a4dc2c2b9f8dfb4424b5c9cb59a73aaffc0fa87d3d7f6a6090d5351b7f"
+        "size": 13157361,
+        "sha256": "b15b292a977d4d8e0c968ac94f1c4ee703521afbb303074f5d4684813a262119"
       },
       "mapping.json": {
         "size": 1027264,
@@ -71,8 +71,8 @@
     "verified_at": "2026-12-28T17:08:35+00:00"
   },
   "patcher_asset": {
-    "version": "0.6.47",
-    "size": 107876864,
-    "sha256": "58f237bc5fc1ecc32f24b6260e417af7cb231a1b74724598706e458a0a26c946"
+    "version": "0.6.48",
+    "size": 107876352,
+    "sha256": "80694a74a8fe100e699dce1d1dfd9cdd4fd2369561d4159bf0e953bf46451469"
   }
 }
