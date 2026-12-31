@@ -1,20 +1,26 @@
-# Azur Promilia English — v0.6.48
+# Azur Promilia English — v0.6.49
 
 CPDD community English patcher for the **Japanese PC client**. Community testers have successfully applied English and launched the game. Corrections and coverage updates will continue as the game updates.
 
 ## Download
 
-Download **[AzurPromiliaEnglish.exe](https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.48/AzurPromiliaEnglish.exe)** from the [v0.6.48 release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.48).
+Download **[AzurPromiliaEnglish.exe](https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.49/AzurPromiliaEnglish.exe)** from the [v0.6.49 release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.49).
+
+## Repair game files (0.6.49)
+
+To keep Japanese text after an update, close the game and launcher. On the **Game** or **Mods** tab, go to **Local recovery**, select **Repair game files** and confirm. The patcher verifies official JP archives, downloads missing or damaged files and syncs the manifests without downloading or applying a translation.
+
+**Repair removes recognized patches and mods.** Reinstall the mods you want afterward. If interrupted, select **Repair game files** again to resume. Repair requires an internet connection and is disabled while **Settings → Update through the game** is on. Use the official launcher for required client updates.
 
 ## Equip buttons and Kibo text fixes (0.6.48)
 
-Close the game and launcher, update the Windows patcher to **0.6.48**, then select **Apply English**.
+Close the game and launcher, update the Windows patcher to **0.6.48 or newer**, then select **Apply English**.
 
 - The Anima and gear actions beside **Enhance** now use **Equip**. Menu headings keep **Equipment**.
 - All 23 **Freeze** definitions use “Prevents the target from acting.” Skill damage and durations are unchanged.
 - **Great Wolf Ul** is now **Great Wolf Uru** in the glossary and all 23 matching game strings, including bond objectives and skill text.
 
-The button fix requires 0.6.48. The [English data update](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/data-jp-36345835-20261231-equip) also works with patcher 0.6.40 and newer.
+The button fix requires 0.6.48 or newer. The [English data update](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/data-jp-36345835-20261231-equip) also works with patcher 0.6.40 and newer.
 
 ## Korean and Chinese voices (0.6.47)
 
@@ -225,7 +231,7 @@ Version 0.6.17 corrects the message shown when content versions match without a 
 
 **Broken installation after an update or repair?** Update to the latest patcher, close the game and official launcher, then press **Apply English / Apply translation**. The patcher automatically repairs supported missing or damaged files, rebuilds verified Japanese backups when available and resumes recognized interrupted patches before continuing. Keep the patcher's recovery files; do not delete AppData. If something cannot be repaired safely, the patcher explains the problem and next step.
 
-The [current English data](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/data-jp-3510739-20261217) includes **76,094 entries** for Japanese build **3510739**, **97 graphics** and **39 news articles**. The [English base kit](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translator-kit.zip) uses this same catalog.
+The [current English data](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/data-jp-36345835-20261231-natural) includes **76,106 entries** for Japanese build **36345835**, **97 graphics** and **39 news articles**. The [December 23 English base kit](https://github.com/Lani27/azur-promilia-english-patch/releases/download/translator-files-20261223.1/translator-kit.zip) still uses the December 17 catalog with **76,094 entries**.
 
 The [December 4 English release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/data-spacing-duel-glossary-20261204) contains **72,213 supported game/interface translations**, **89 approved English graphics** and **32 news article bodies** for content **3330236**. It preserves earlier content, including Kibo gene corrections, and adds 289 reviewed text corrections, 117 glossary additions/corrections, and dialogue/Kibo layout improvements. Farm labels and equipment descriptions retain their full English wording. Later updates arrive through the patcher. Automated temporary-copy checks matched all 72,213 strings with no missing translations in that supported set. New or changed game text can remain Japanese until matching English is available. Unsupported image lettering and untested layouts are not covered by that count.
 
@@ -239,19 +245,19 @@ Brazilian Portuguese contributor: **reinhardwq**.
 Spanish contributor: **[KarloZ7715](https://github.com/KarloZ7715)**.
 New independent Thai translation: **[CXZP](https://github.com/CXZP)** ([#28](https://github.com/Lani27/azur-promilia-english-patch/issues/28)).
 German translation: **[Y4mikuro](https://github.com/Y4mikuro)** and their assisting friend ([#4](https://github.com/Lani27/azur-promilia-english-patch/issues/4)).
-Korean translation: **[jinhhyoun-ctrl](https://github.com/jinhhyoun-ctrl)** ([#20](https://github.com/Lani27/azur-promilia-english-patch/issues/20)).
+Korean contributors include **[jinhhyoun-ctrl](https://github.com/jinhhyoun-ctrl)** ([#20](https://github.com/Lani27/azur-promilia-english-patch/issues/20)) and **[ddojuki-creator](https://github.com/ddojuki-creator)** ([#48](https://github.com/Lani27/azur-promilia-english-patch/issues/48)).
 
-The table shows exact matches against the **76,094 English entries** in `data-jp-3510739-20261217`. The Thai and French packs include the translations submitted in [#43](https://github.com/Lani27/azur-promilia-english-patch/issues/43) and [#46](https://github.com/Lani27/azur-promilia-english-patch/issues/46).
+The table shows exact matches against the **76,106 English entries** in [the December 31 catalog](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/data-jp-36345835-20261231-natural). It includes the Thai update in [#43](https://github.com/Lani27/azur-promilia-english-patch/issues/43), French updates in [#46](https://github.com/Lani27/azur-promilia-english-patch/issues/46) and [#49](https://github.com/Lani27/azur-promilia-english-patch/issues/49), and the Korean update in [#48](https://github.com/Lani27/azur-promilia-english-patch/issues/48).
 
 | Language | Translated | English fallback |
 | --- | ---: | ---: |
-| Français | 68,980 | 7,114 |
-| Bahasa Indonesia | 62,722 | 13,372 |
-| Deutsch | 60,084 | 16,010 |
-| ไทย | 71,309 | 4,785 |
-| 한국어 | 60,142 | 15,952 |
-| Español | 62,286 | 13,808 |
-| Português (Brasil) | 60,735 | 15,359 |
+| Français | 65,903 | 10,203 |
+| Bahasa Indonesia | 59,956 | 16,150 |
+| Deutsch | 57,711 | 18,395 |
+| ไทย | 67,171 | 8,935 |
+| 한국어 | 75,787 | 319 |
+| Español | 59,621 | 16,485 |
+| Português (Brasil) | 58,266 | 17,840 |
 
 The patcher uses English for missing entries and changed references. The contributor review files preserve previous wording. The editable kits also flag formatting problems for review.
 
