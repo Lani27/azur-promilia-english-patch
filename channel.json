@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "sequence": 1798726925373,
+  "sequence": 1798726925374,
   "state": "ready",
   "minimum_patcher": "0.6.40",
-  "latest_patcher": "0.6.48",
+  "latest_patcher": "0.6.49",
   "minimum_engine": 1,
   "required_capabilities": [
     "camera-distance-fade-v1",
@@ -36,8 +36,8 @@
     "unity-ui-layout-v1",
     "unity-ui-text-flow-v1"
   ],
-  "patcher_url": "https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.48",
-  "reason": "Apply English again for clearer skill descriptions, tutorials and UI messages. Use patcher 0.6.48 for the Equip button fixes.",
+  "patcher_url": "https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.49",
+  "reason": "Optional patcher 0.6.49 adds Repair game files for players who want to keep Japanese text after an update. Reinstall mods after repair.",
   "data": {
     "version": "jp-36345835-20261231-natural",
     "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/data-jp-36345835-20261231-natural/english-data.zip",
@@ -59,9 +59,9 @@
     }
   },
   "patcher_asset": {
-    "version": "0.6.48",
-    "size": 107876352,
-    "sha256": "80694a74a8fe100e699dce1d1dfd9cdd4fd2369561d4159bf0e953bf46451469"
+    "version": "0.6.49",
+    "size": 107896832,
+    "sha256": "9b1a097ad238515be1ce346f1c9531263bbee26a1329a5ca8cd49026a1d237d1"
   },
   "game_content": {
     "schema": 1,
