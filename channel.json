@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "sequence": 1798726925374,
+  "sequence": 1798726925375,
   "state": "ready",
   "minimum_patcher": "0.6.40",
-  "latest_patcher": "0.6.49",
+  "latest_patcher": "0.6.50",
   "minimum_engine": 1,
   "required_capabilities": [
     "camera-distance-fade-v1",
@@ -36,8 +36,8 @@
     "unity-ui-layout-v1",
     "unity-ui-text-flow-v1"
   ],
-  "patcher_url": "https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.49",
-  "reason": "Optional patcher 0.6.49 adds Repair game files for players who want to keep Japanese text after an update. Reinstall mods after repair.",
+  "patcher_url": "https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.50",
+  "reason": "Optional patcher 0.6.50 adds early JP 1.1 pre-download. Check again in Pre-Download on January 3 at or after 11:00 a.m. JST to verify and reuse your files against the official list.",
   "data": {
     "version": "jp-36345835-20261231-natural",
     "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/data-jp-36345835-20261231-natural/english-data.zip",
@@ -59,9 +59,9 @@
     }
   },
   "patcher_asset": {
-    "version": "0.6.49",
-    "size": 107896832,
-    "sha256": "9b1a097ad238515be1ce346f1c9531263bbee26a1329a5ca8cd49026a1d237d1"
+    "version": "0.6.50",
+    "size": 108443648,
+    "sha256": "29d5e7317b43d5094f9bbc0d8b4fd8870425d8b3d5a3115e0e810e765b6bde8b"
   },
   "game_content": {
     "schema": 1,
