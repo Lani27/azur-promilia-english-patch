@@ -1,16 +1,30 @@
-# Azur Promilia English — v0.6.49
+# Azur Promilia English — v0.6.50
 
 CPDD community English patcher for the **Japanese PC client**. Community testers have successfully applied English and launched the game. Corrections and coverage updates will continue as the game updates.
 
 ## Download
 
-Download **[AzurPromiliaEnglish.exe](https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.49/AzurPromiliaEnglish.exe)** from the [v0.6.49 release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.49).
+Download **[AzurPromiliaEnglish.exe](https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.50/AzurPromiliaEnglish.exe)** from the [v0.6.50 release](https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.50).
+
+## Early pre-download for JP 1.1 (0.6.50)
+
+**Already downloaded early? Check again on Sunday, January 3, 2027 at or after 11:00 a.m. JST (02:00 UTC).** Open **Pre-Download → Check pre-download** once the official list is live. Keep your early cache so the patcher can reuse it.
+
+**Before January 3** — Early pre-download is optional and experimental. Close the game and official launcher. In **Pre-Download**, check the game folder and free space, then select **Check pre-download**. Review the estimate and confirm to save files in a separate cache on the game drive. You can cancel and resume later. Your current installation stays playable.
+
+The early list may include optional files or files that change before release. You may need extra space and another download. If space or bandwidth is tight, wait for the official list or skip pre-download entirely.
+
+**On January 3** — The patcher compares the saved files with the official JP file sizes and checksums, even if an archive has been renamed. Review the remaining download and confirm. Matching archives move into the launcher cache. Only missing or changed files need downloading. If the list is late or changes, keep the cache and check again later.
+
+**On January 5** — Once 1.1 is live, close the game and launcher. On the **Game** tab, choose **Apply English**, **Apply translation** or **Launch game** and confirm the update. The patcher installs the released client and clears leftover early files after a successful installation. Translations and mods may need compatible updates.
+
+If **Settings → Update through the game** is on, the patcher skips pre-download and client installation. Use the official launcher for both.
 
 ## Repair game files (0.6.49)
 
 To keep Japanese text after an update, close the game and launcher. On the **Game** or **Mods** tab, go to **Local recovery**, select **Repair game files** and confirm. The patcher verifies official JP archives, downloads missing or damaged files and syncs the manifests without downloading or applying a translation.
 
-**Repair removes recognized patches and mods.** Reinstall the mods you want afterward. If interrupted, select **Repair game files** again to resume. Repair requires an internet connection and is disabled while **Settings → Update through the game** is on. Use the official launcher for required client updates.
+**Repair removes recognized patches and mods.** Reinstall the mods you want afterward. If interrupted, select **Repair game files** again to resume. Repair requires an internet connection and is disabled while **Settings → Update through the game** is on.
 
 ## Equip buttons and Kibo text fixes (0.6.48)
 
@@ -224,7 +238,7 @@ Version 0.6.20 added an optional **Mob Rendering Distance** mod with a +0 to +25
 
 Version 0.6.17 corrects the message shown when content versions match without a full file scan. An English data update also fixes repeated dialogue endings and a visible formatting tag.
 
-1. Install any client/executable update through the official launcher, then close the game and official launcher. The patcher can download supported in-game content updates.
+1. Close the game and the official launcher. The patcher can install supported JP client and content updates. If **Settings → Update through the game** is on, finish updates through the official launcher and game first, then close both.
 2. Open the patcher and select the folder containing `AzurPromiliaJP.exe`.
 3. For English, select **Apply English**. For another language, choose **Settings → Game language**, wait for its download, then select **Apply translation**.
 4. Apply automatically handles supported content downloads and repairs, restores recognized patches, then reapplies your language and mods. Select **Launch game**; it checks live game content again before starting and prompts if a content update is needed, alongside translation/news and patcher updates. It uses the game's normal graphics mode, or DX11 when an Upscaler Options setup is installed.
