@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 1798814006803,
+  "sequence": 1798814006804,
   "state": "ready",
   "minimum_patcher": "0.6.40",
   "latest_patcher": "0.6.50",
@@ -39,14 +39,14 @@
   "patcher_url": "https://github.com/Lani27/azur-promilia-english-patch/releases/tag/patcher-v0.6.50",
   "reason": "Optional patcher 0.6.50 adds early JP 1.1 pre-download. Check again in Pre-Download on January 3 at or after 11:00 a.m. JST to verify and reuse your files against the official list.",
   "data": {
-    "version": "jp-36345835-20270101-effects",
-    "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/data-jp-36345835-20270101-effects/english-data.zip",
-    "size": 13324148,
-    "sha256": "25b1f3fe14e445efcec6bf574e43a41a6963621efa809aded20f6350d9ba501e",
+    "version": "jp-36941668-20270102-en",
+    "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/data-jp-36941668-20270102-en/english-data.zip",
+    "size": 13324767,
+    "sha256": "946dd81653f0c0efefaea1a22571f4d3e3c75c132d644c01cea827f9c697f13b",
     "files": {
       "english.catalog.json.gz": {
-        "size": 13153663,
-        "sha256": "b1857e7fd05ab73a49d8e15026cc785633c46fd815393c07b96c2d86a4c00416"
+        "size": 13154227,
+        "sha256": "770ce3bd6451870abc156a2d4afcf9e5e6e7913d37c83480537471f17fc7d34c"
       },
       "mapping.json": {
         "size": 1027264,
@@ -67,12 +67,12 @@
     "schema": 1,
     "launcher_version": "1.0.2",
     "packages": {
-      "default_package": 36345835,
-      "raw_base_package": 36345835,
-      "raw_nostreaming_package": 36345835,
-      "raw_streaming_package": 36345835,
+      "default_package": 36941668,
+      "raw_base_package": 36941668,
+      "raw_nostreaming_package": 36941668,
+      "raw_streaming_package": 36941668,
       "static_package": 3075915
     },
-    "verified_at": "2026-12-28T17:08:35+00:00"
+    "verified_at": "2027-01-02T08:00:50+00:00"
   }
 }
